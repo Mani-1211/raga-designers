@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Raga Designers — Premium Design Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="logo">
+    <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;">
+      <!-- Outer ring -->
+      <circle cx="22" cy="22" r="20" stroke="#C9A96E" stroke-width="1.2" fill="none" opacity="0.6"/>
+      <!-- Inner diamond shape -->
+      <path d="M22 6 L38 22 L22 38 L6 22 Z" stroke="#C9A96E" stroke-width="1" fill="none" opacity="0.35"/>
+      <!-- Center R letterform -->
+      <text x="22" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#C9A96E" letter-spacing="-1">R</text>
+      <!-- Corner accent dots -->
+      <circle cx="22" cy="3" r="1.5" fill="#C9A96E" opacity="0.7"/>
+      <circle cx="22" cy="41" r="1.5" fill="#C9A96E" opacity="0.7"/>
+      <circle cx="3" cy="22" r="1.5" fill="#C9A96E" opacity="0.7"/>
+      <circle cx="41" cy="22" r="1.5" fill="#C9A96E" opacity="0.7"/>
+    </svg>
+    <span class="logo-text">Raga <em>Designers</em></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Work</a></li>
+    <li><a href="#testimonials">Clients</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about"        onclick="closeMobile()">About</a>
+  <a href="#services"     onclick="closeMobile()">Services</a>
+  <a href="#portfolio"    onclick="closeMobile()">Work</a>
+  <a href="#testimonials" onclick="closeMobile()">Clients</a>
+  <a href="#contact"      onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <!-- Background Video -->
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-working-on-a-computer-in-the-dark-2740-large.mp4" type="video/mp4">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-person-typing-on-a-laptop-4829-large.mp4" type="video/mp4">
+  </video>
+  <div class="hero-video-overlay"></div>
+  <div class="hero-bg-lines"></div>
+  <div class="hero-accent"></div>
+  <div class="hero-accent-2"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-orb hero-orb-3"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Premium Design Studio · Since 2015</div>
+    <h1 class="hero-title">Where <em>Design</em><br>Meets Purpose</h1>
+    <p class="hero-sub">We craft brand identities, digital experiences, and visual stories that elevate your business and captivate your audience.</p>
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn-primary">View Our Work →</a>
+      <a href="#contact"   class="btn-outline">Start a Project</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-bar-overlay"></div>
+  <div class="stats-bar-content">
+    <div class="stats-bar-heading">
+      <h2>Highly Experienced, we've been in business for <em>10 years</em> for a reason!</h2>
+      <p>A Chennai based design studio with the most trusted creative professionals in the city.<br>We lay the foundation for the future of your business.</p>
+    </div>
+    <div class="stats-row">
+      <div class="stat-item"><div class="stat-icon">◎</div><div class="stat-label">Projects Delivered</div><div class="stat-number" id="counter-1">0</div></div>
+      <div class="stat-item"><div class="stat-icon">☺</div><div class="stat-label">Happy Clients</div><div class="stat-number" id="counter-2">0</div></div>
+      <div class="stat-item"><div class="stat-icon">✦</div><div class="stat-label">Awards Won</div><div class="stat-number" id="counter-3">0</div></div>
+      <div class="stat-item"><div class="stat-icon">◈</div><div class="stat-label">Years Experience</div><div class="stat-number" id="counter-4">0</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual reveal">
+      <div class="about-img-placeholder" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80');background-size:cover;background-position:center;"><div class="about-img-inner" style="font-size:0;background:rgba(13,13,13,0.3);position:absolute;inset:0;"></div></div>
+      <div class="about-badge"><strong>10+</strong>Years of<br>Excellence</div>
+    </div>
+    <div class="about-text">
+      <div class="section-tag">Our Story</div>
+      <h2 class="section-title reveal">Crafting Experiences<br>That Endure</h2>
+      <p class="reveal reveal-delay-1">Raga Designers is a Chennai-based premium design studio founded on the belief that exceptional design has the power to transform businesses and move people.</p>
+      <p class="reveal reveal-delay-2">From brand identity to full digital experiences, we bring together strategy, aesthetics, and craft — working closely with founders, marketers, and product teams who refuse to settle for ordinary.</p>
+      <div class="about-pillars reveal reveal-delay-3">
+        <div class="pillar"><div class="pillar-title">Strategic</div><div class="pillar-body">Every design decision rooted in your business goals.</div></div>
+        <div class="pillar"><div class="pillar-title">Refined</div><div class="pillar-body">Premium aesthetics with meticulous attention to detail.</div></div>
+        <div class="pillar"><div class="pillar-title">Human</div><div class="pillar-body">Experiences built around real people and real needs.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-header">
+    <div><div class="section-tag">What We Do</div><h2 class="section-title light reveal">Our Services</h2></div>
+    <a href="#contact" class="btn-outline reveal">Get a Quote →</a>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal"><div class="service-icon">Br</div><div class="service-name">Brand Identity</div><div class="service-desc">Logo design, visual systems, brand guidelines, and identity rollouts that make your brand unmistakable.</div><div class="service-num">01</div></div>
+    <div class="service-card reveal reveal-delay-1"><div class="service-icon">UI</div><div class="service-name">UI/UX Design</div><div class="service-desc">Intuitive interfaces and user journeys for web and mobile products that delight users at every step.</div><div class="service-num">02</div></div>
+    <div class="service-card reveal reveal-delay-2"><div class="service-icon">We</div><div class="service-name">Web Design</div><div class="service-desc">Pixel-perfect, responsive websites that convert visitors into customers and tell your brand story.</div><div class="service-num">03</div></div>
+    <div class="service-card reveal reveal-delay-1"><div class="service-icon">Pr</div><div class="service-name">Print & Packaging</div><div class="service-desc">From business cards to packaging design — tangible touchpoints that leave a lasting impression.</div><div class="service-num">04</div></div>
+    <div class="service-card reveal reveal-delay-2"><div class="service-icon">Mo</div><div class="service-name">Motion & Animation</div><div class="service-desc">Brand motion systems, explainer videos, and micro-animations that bring your brand to life.</div><div class="service-num">05</div></div>
+    <div class="service-card reveal reveal-delay-3"><div class="service-icon">St</div><div class="service-name">Brand Strategy</div><div class="service-desc">Positioning, messaging frameworks, and market research to anchor every design decision in purpose.</div><div class="service-num">06</div></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-tag">Selected Works</div>
+  <h2 class="section-title reveal">Our Portfolio</h2>
+  <div class="portfolio-filter">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="branding">Branding</button>
+    <button class="filter-btn" data-filter="web">Web Design</button>
+    <button class="filter-btn" data-filter="packaging">Packaging</button>
+    <button class="filter-btn" data-filter="ui">UI/UX</button>
+  </div>
+  <div class="portfolio-grid" id="portfolioGrid"></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="testimonials-header">
+    <div class="section-tag" style="justify-content:center;">Client Love</div>
+    <h2 class="section-title light reveal">What Our Clients Say</h2>
+  </div>
+  <div class="testimonials-track-wrap">
+    <div class="testimonials-track" id="testiTrack"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-tag">Get In Touch</div>
+  <h2 class="section-title reveal">Start Your Project</h2>
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <p>Ready to create something extraordinary? Tell us about your project and we'll get back to you within 24 hours.</p>
+      <div class="contact-details">
+        <div class="contact-item"><div class="contact-icon">@</div><div class="contact-item-text"><label>Email Us</label><span>hello@ragadesigners.com</span></div></div>
+        <div class="contact-item"><div class="contact-icon">&#9990;</div><div class="contact-item-text"><label>Call Us</label><span>+91 98765 43210</span></div></div>
+        <div class="contact-item"><div class="contact-icon">&#128205;</div><div class="contact-item-text"><label>Visit Us</label><span>Anna Nagar, Chennai, Tamil Nadu</span></div></div>
+      </div>
+    </div>
+    <form class="contact-form reveal reveal-delay-1" id="contactForm" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group"><label for="fname">First Name</label><input type="text" id="fname" placeholder="Arjun" required /></div>
+        <div class="form-group"><label for="lname">Last Name</label><input type="text" id="lname" placeholder="Kumar" required /></div>
+      </div>
+      <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" placeholder="arjun@example.com" required /></div>
+      <div class="form-group">
+        <label for="service">Service Needed</label>
+        <select id="service">
+          <option value="">Select a service…</option>
+          <option>Brand Identity</option><option>UI/UX Design</option><option>Web Design</option>
+          <option>Print &amp; Packaging</option><option>Motion &amp; Animation</option><option>Brand Strategy</option>
+        </select>
+      </div>
+      <div class="form-group"><label for="message">Tell Us About Your Project</label><textarea id="message" placeholder="Briefly describe your project, goals, and timeline…" required></textarea></div>
+      <div class="form-submit">
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Send Message →</button>
+        <p class="form-note">We'll respond within 24 hours. No spam, ever.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#hero" class="logo">
+    <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;">
+      <!-- Outer ring -->
+      <circle cx="22" cy="22" r="20" stroke="#C9A96E" stroke-width="1.2" fill="none" opacity="0.6"/>
+      <!-- Inner diamond shape -->
+      <path d="M22 6 L38 22 L22 38 L6 22 Z" stroke="#C9A96E" stroke-width="1" fill="none" opacity="0.35"/>
+      <!-- Center R letterform -->
+      <text x="22" y="28" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#C9A96E" letter-spacing="-1">R</text>
+      <!-- Corner accent dots -->
+      <circle cx="22" cy="3" r="1.5" fill="#C9A96E" opacity="0.7"/>
+      <circle cx="22" cy="41" r="1.5" fill="#C9A96E" opacity="0.7"/>
+      <circle cx="3" cy="22" r="1.5" fill="#C9A96E" opacity="0.7"/>
+      <circle cx="41" cy="22" r="1.5" fill="#C9A96E" opacity="0.7"/>
+    </svg>
+    <span class="logo-text">Raga <em>Designers</em></span>
+  </a>
+      <p>Premium design studio crafting brand identities and digital experiences for businesses that demand excellence.</p>
+    </div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="#services">Brand Identity</a></li><li><a href="#services">UI/UX Design</a></li><li><a href="#services">Web Design</a></li><li><a href="#services">Print &amp; Packaging</a></li><li><a href="#services">Motion Design</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#portfolio">Our Work</a></li><li><a href="#testimonials">Clients</a></li><li><a href="#contact">Contact</a></li><li><a href="#">Careers</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:hello@ragadesigners.com">hello@ragadesigners.com</a></li><li><a href="tel:+919876543210">+91 98765 43210</a></li><li><a href="#">Anna Nagar, Chennai</a></li><li><a href="#">Mon – Fri, 9am – 6pm</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 Raga Designers. All rights reserved.</p>
+    <div class="footer-socials">
+      <a href="#" class="social-link" aria-label="Instagram">In</a>
+      <a href="#" class="social-link" aria-label="Behance">Be</a>
+      <a href="#" class="social-link" aria-label="LinkedIn">Li</a>
+      <a href="#" class="social-link" aria-label="Twitter">Tw</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
